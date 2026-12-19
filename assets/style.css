@@ -93,6 +93,14 @@ h1.title { font-size: clamp(2.7rem, 16.5vw, 9rem); line-height: .95; }
 .copy p { margin: 0 0 1em; text-wrap: pretty; }
 .copy strong { font-weight: 400; color: #f0d07e; }
 
+/* Links look like the text around them; only the underline sets them apart. */
+.copy a, .copy a:visited, .copy a:hover, .copy a:active {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: .18em;
+}
+
 .lede { font-size: 1.5rem; line-height: 1.4; text-align: center; text-wrap: balance; }
 .quiet { font-style: italic; text-align: center; color: #cfc4ad; text-wrap: balance; }
 
