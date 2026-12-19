@@ -13,6 +13,7 @@ body {
   min-height: 100vh;
   min-height: 100svh;
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   place-items: center;
   padding: env(safe-area-inset-top) env(safe-area-inset-right)
            env(safe-area-inset-bottom) env(safe-area-inset-left);
@@ -64,3 +65,58 @@ h1 {
     drop-shadow(.008em .012em 0 #2e1b04)
     drop-shadow(.02em .05em .05em rgba(0, 0, 0, .85));
 }
+
+/* ---------- Page copy ---------- */
+@font-face {
+  font-family: "EB Garamond";
+  src: url("garamond.woff2") format("woff2");
+  font-display: swap;
+}
+@font-face {
+  font-family: "EB Garamond";
+  font-style: italic;
+  src: url("garamond-italic.woff2") format("woff2");
+  font-display: swap;
+}
+
+body {
+  font: 400 1.3125rem/1.5 "EB Garamond", Georgia, serif;
+  color: #ece4d3;
+}
+main { width: 100%; min-width: 0; padding: 2rem 0 4rem; }
+
+h1.title { font-size: clamp(3rem, 18.5vw, 10rem); line-height: .95; }
+
+.copy { max-width: 34rem; margin: 0 auto; padding: 0 1.5rem; }
+.copy p { margin: 0 0 1em; text-wrap: pretty; }
+.copy strong { font-weight: 400; color: #f0d07e; }
+
+.lede { font-size: 1.5rem; line-height: 1.4; text-align: center; text-wrap: balance; }
+.quiet { font-style: italic; text-align: center; color: #cfc4ad; text-wrap: balance; }
+
+h2 {
+  margin: 2.75rem 0 .5rem;
+  font: 400 2.5rem/1.15 "Niconne", "Snell Roundhand", cursive;
+  color: #e6c069;
+  text-shadow: 0 -1px 0 #fff0b8, 0 2px 1px #2e1b04;
+}
+
+.copy ul, .copy ol { margin: 0 0 1em; padding: 0; list-style: none; }
+.copy li { margin: 0 0 .9em; text-wrap: pretty; }
+.copy ol { counter-reset: step; }
+.copy ol li { counter-increment: step; position: relative; padding-left: 2.6rem; }
+.copy ol li::before {
+  content: counter(step);
+  position: absolute; left: 0; top: -.12em;
+  font: 400 2.1rem/1.15 "Niconne", cursive;
+  color: #e6c069;
+}
+
+.mission {
+  margin: 0 0 1.25rem;
+  padding: 1.1rem 1.25rem 1.2rem;
+  border: 1px solid #8a6626;
+  background: rgba(5, 5, 6, .6);
+}
+.mission h3 { margin: 0 0 .25rem; font: 400 1.9rem/1.2 "Niconne", cursive; color: #e6c069; }
+.mission p { margin: 0; }
