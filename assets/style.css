@@ -85,6 +85,8 @@ body {
 }
 main { width: 100%; min-width: 0; padding: 2rem 0 4rem; }
 
+h1 .pre { display: block; font-size: .5em; line-height: 1; margin-bottom: -.1em; }
+
 h1.title { font-size: clamp(3rem, 18.5vw, 10rem); line-height: .95; }
 
 .copy { max-width: 34rem; margin: 0 auto; padding: 0 1.5rem; }
