@@ -1,0 +1,66 @@
+@font-face {
+  font-family: "Niconne";
+  src: url("niconne.woff2") format("woff2");
+  font-display: block;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { background: #050506; -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  min-height: 100svh;
+  display: grid;
+  place-items: center;
+  padding: env(safe-area-inset-top) env(safe-area-inset-right)
+           env(safe-area-inset-bottom) env(safe-area-inset-left);
+  overflow-x: hidden;
+}
+
+/* Smoke sits on its own fixed layer: iOS Safari ignores background-attachment: fixed. */
+.smoke {
+  position: fixed;
+  inset: 0;
+  height: 100vh;
+  height: 100lvh;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+}
+.smoke::before {
+  content: "";
+  position: absolute;
+  inset: -8%;
+  background: url("smoke.webp") center / cover no-repeat;
+  animation: drift 48s ease-in-out infinite alternate;
+}
+@keyframes drift {
+  from { transform: translate3d(-2%, 2%, 0) scale(1); }
+  to   { transform: translate3d(2%, -3%, 0) scale(1.1); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .smoke::before { animation: none; }
+}
+
+h1 {
+  margin: 0;
+  /* Padding keeps the script's swashes inside the gradient's paint area. */
+  padding: .15em .12em .25em;
+  font: 400 clamp(4.5rem, 29vw, 15rem)/1.1 "Niconne", "Snell Roundhand", cursive;
+  text-align: center;
+  white-space: nowrap;
+  color: #d9b45b;
+  background: linear-gradient(168deg,
+    #fff0b8 22%, #e6c069 38%, #b98930 52%, #f0d07e 62%, #a87626 78%, #7c5216 90%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  /* Emboss: lit edge above-left, shaded edge below-right, then a cast shadow. */
+  filter:
+    drop-shadow(-.006em -.008em 0 #fff6d2)
+    drop-shadow(.008em .012em 0 #5a390c)
+    drop-shadow(.008em .012em 0 #2e1b04)
+    drop-shadow(.02em .05em .05em rgba(0, 0, 0, .85));
+}
