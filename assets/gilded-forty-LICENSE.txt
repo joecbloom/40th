@@ -1,3 +1,5 @@
+Gilded Forty is a slightly lighter modification of the font by Vernon Adams credited below, under the same license.
+
 Copyright (c) 2011 by vernon adams (vern@newtypography.co.uk), with Reserved Font Name Niconne.
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.

@@ -1,6 +1,6 @@
 @font-face {
-  font-family: "Niconne";
-  src: url("niconne.woff2") format("woff2");
+  font-family: "Gilded Forty";
+  src: url("gilded-forty.woff2") format("woff2");
   font-display: block;
 }
 
@@ -49,7 +49,7 @@ h1 {
   margin: 0;
   /* Padding keeps the script's swashes inside the gradient's paint area. */
   padding: .15em .12em .25em;
-  font: 400 clamp(4.5rem, 29vw, 15rem)/1.1 "Niconne", "Snell Roundhand", cursive;
+  font: 400 clamp(4rem, 26vw, 13.5rem)/1.1 "Gilded Forty", "Snell Roundhand", cursive;
   text-align: center;
   white-space: nowrap;
   color: #d9b45b;
@@ -87,7 +87,7 @@ main { width: 100%; min-width: 0; padding: 2rem 0 4rem; }
 
 h1 .pre { display: block; font-size: .5em; line-height: 1; margin-bottom: -.1em; }
 
-h1.title { font-size: clamp(3rem, 18.5vw, 10rem); line-height: .95; }
+h1.title { font-size: clamp(2.7rem, 16.5vw, 9rem); line-height: .95; }
 
 .copy { max-width: 34rem; margin: 0 auto; padding: 0 1.5rem; }
 .copy p { margin: 0 0 1em; text-wrap: pretty; }
@@ -98,7 +98,7 @@ h1.title { font-size: clamp(3rem, 18.5vw, 10rem); line-height: .95; }
 
 h2 {
   margin: 2.75rem 0 .5rem;
-  font: 400 2.5rem/1.15 "Niconne", "Snell Roundhand", cursive;
+  font: 400 2.25rem/1.15 "Gilded Forty", "Snell Roundhand", cursive;
   color: #e6c069;
   text-shadow: 0 -1px 0 #fff0b8, 0 2px 1px #2e1b04;
 }
@@ -110,7 +110,7 @@ h2 {
 .copy ol li::before {
   content: counter(step);
   position: absolute; left: 0; top: -.12em;
-  font: 400 2.1rem/1.15 "Niconne", cursive;
+  font: 400 1.9rem/1.15 "Gilded Forty", cursive;
   color: #e6c069;
 }
 
@@ -132,7 +132,7 @@ h2 {
 }
 .mission summary::-webkit-details-marker { display: none; }
 .mission summary:focus-visible { outline: 2px solid #f0d07e; outline-offset: 3px; }
-.mission h3 { margin: 0; font: 400 1.9rem/1.2 "Niconne", cursive; color: #e6c069; white-space: nowrap; }
+.mission h3 { margin: 0; font: 400 1.7rem/1.2 "Gilded Forty", cursive; color: #e6c069; white-space: nowrap; }
 .reveal {
   flex: none;
   padding: .45rem .75rem .5rem;
