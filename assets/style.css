@@ -112,11 +112,35 @@ h2 {
   color: #e6c069;
 }
 
+/* Missions stay hidden until tapped */
 .mission {
   margin: 0 0 1.25rem;
-  padding: 1.1rem 1.25rem 1.2rem;
   border: 1px solid #8a6626;
   background: rgba(5, 5, 6, .6);
 }
-.mission h3 { margin: 0 0 .25rem; font: 400 1.9rem/1.2 "Niconne", cursive; color: #e6c069; }
-.mission p { margin: 0; }
+.mission summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .5rem;
+  padding: 1rem;
+  cursor: pointer;
+  list-style: none;
+  -webkit-tap-highlight-color: transparent;
+}
+.mission summary::-webkit-details-marker { display: none; }
+.mission summary:focus-visible { outline: 2px solid #f0d07e; outline-offset: 3px; }
+.mission h3 { margin: 0; font: 400 1.9rem/1.2 "Niconne", cursive; color: #e6c069; white-space: nowrap; }
+.reveal {
+  flex: none;
+  padding: .45rem .75rem .5rem;
+  border-radius: 2px;
+  background: linear-gradient(168deg, #f3d88c, #c9983c 60%, #a87626);
+  color: #1a1004;
+  font-size: 1.125rem;
+  line-height: 1.2;
+}
+.reveal::before { content: "Tap to Reveal"; }
+.mission[open] .reveal { background: none; box-shadow: inset 0 0 0 1px #8a6626; color: #e6c069; }
+.mission[open] .reveal::before { content: "Tap to Hide"; }
+.mission > p { margin: 0; padding: .1rem 1rem 1.2rem; }
